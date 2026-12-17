@@ -3,6 +3,7 @@ allowBuilds:
   vue-demi: true
 
 minimumReleaseAgeExclude:
+  - '@frigear-nu/notify@0.4.1'
   - '@frigear-nu/mobile@0.6.7'
   - tailwindcss@4.3.5
   - '@frigear-nu/module-kit@1.3.15'
