@@ -1,13 +1,13 @@
 {
-  "originHash" : "47ae6374e28cc93841465eddb4e15d0735650bcb5d4f539428152faa2928c700",
+  "originHash" : "bcb9a42093158884fe3cb1ec1bb410b8acf2e4de36cc17985bde5e4e5a20fc19",
   "pins" : [
     {
       "identity" : "capacitor-swift-pm",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ionic-team/capacitor-swift-pm.git",
       "state" : {
-        "revision" : "e9e932f7748d3b948bc47f5791c761ac5221ec6a",
-        "version" : "8.6.0"
+        "revision" : "155288ea5042798b040034c87da041cdf09fc2ee",
+        "version" : "8.7.1"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/OutSystems/OSBarcodeLib-iOS.git",
       "state" : {
-        "revision" : "c97a837b5faaca004b28c03c309a1578f2bd6c21",
-        "version" : "3.0.0"
+        "revision" : "c4cfe4de0d8e9803478e4624bafcf1e914d9eaf2",
+        "version" : "3.0.1"
       }
     }
   ],
